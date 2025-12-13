@@ -133,7 +133,7 @@
     "yellowish_skin"
   ],
   "diseases": {
-    "(vertigo)_Paroymsal__Positional_Vertigo": {
+    "Vertigo": {
       "prior": 0.024,
       "likelihoods": {
         "abdominal_pain": 0.008,
